@@ -29,6 +29,4 @@ Sur Android : menu de Chrome › **Installer l'application**.
 
 ## Technique
 
-HTML, CSS et JavaScript sans dépendance, un seul fichier `index.html`. Service worker (`sw.js`) pour le hors-ligne, manifeste web pour l'installation. Hébergé sur GitHub Pages.
-
-Synchro via Supabase : la table est dans un schéma non exposé, et l'app n'y accède que par des fonctions RPC qui exigent un code. Les codes sont générés côté serveur, et le code de synchro est stocké haché (SHA-256). Le pointage se synchronise toutes les 20 secondes, la page Suivi toutes les 15 secondes.
+HTML, CSS et JavaScript sans dépendance, un seul fichier `index.html`, utilisable hors ligne. La synchro entre appareils et la page Suivi sont protégées par un code.
