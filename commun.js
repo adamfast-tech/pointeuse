@@ -1,7 +1,7 @@
 /* Pointeuse de poche — fonctions communes (Pointage + Suivi) */
 window.P = (() => {
-  const SB_RPC = 'https://uwghxfihxznhvhizujjn.supabase.co/rest/v1/rpc/';
-  const SB_KEY = 'sb_publishable_FD1iPhHle7rsL3cacvCA4A_wKDxUdFs';
+  const SB_RPC = 'https://cfcygkmrpxcjideljxxo.supabase.co/rest/v1/rpc/';
+  const SB_KEY = 'sb_publishable_i68zVFGjYsUyKef3b3p4Zw_x_COmUOS';
 
   const store = prefix => ({
     get(k, d) { try { const v = localStorage.getItem(prefix + k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } },
